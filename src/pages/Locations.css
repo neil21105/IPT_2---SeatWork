@@ -1,0 +1,66 @@
+.locations-page {
+  padding: 2rem 0;
+}
+
+.locations-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #8b5a2b;
+  text-align: center;
+}
+
+.locations-intro {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.location-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+  border-left: 4px solid #8b5a2b;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.location-card h2 {
+  color: #8b5a2b;
+  margin-bottom: 1.5rem;
+}
+
+.location-card p {
+  margin-bottom: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.location-card p strong {
+  color: #333;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.address {
+  color: #555;
+}
+
+.phone {
+  color: #555;
+}
+
+.hours {
+  color: #555;
+}
